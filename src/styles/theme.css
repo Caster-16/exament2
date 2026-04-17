@@ -1,0 +1,20 @@
+:root {
+  --navbar-bg: #222;
+  --footer-bg: #2f2d2d;
+  --text-color: #f9f9f9;
+  --title-color: #f9f9f9;
+  --text-secondary: #848282;
+  --card-bg: #2f2d2d;
+  --card-border: #2f2d2d;
+  --btn-bg: #4f46e5;
+}
+
+body {
+  background: #222;
+  color: #f9f9f9;
+}
+
+button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
